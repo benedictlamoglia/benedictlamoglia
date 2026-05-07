@@ -1,81 +1,75 @@
 <div align="center">
 
-# 💫 About Me
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=John%20Benedict&fontAlign=50&fontAlignY=40&color=0:0f172a,100:2563eb&fontColor=ffffff&desc=Aspiring%20Software%20Engineer%20%7C%20Web%20Developer&descAlignY=60&animation=fadeIn"/>
 
-Hi! I'm **John Benedict**, a passionate aspiring developer exploring the world of **web development**, **software engineering**, and **programming** one project at a time.
+# John Benedict
 
-I enjoy learning modern technologies, building creative projects, solving programming problems, and continuously improving my skills as a future software engineer.
+### Aspiring Software Engineer • Web Developer • Lifelong Learner
 
-🌱 Currently learning full-stack development
-💻 Exploring backend and frontend technologies
-🚀 Interested in software engineering & scalable systems
-🎨 Also interested in UI/UX and design tools
-📚 Always learning something new
+Passionate about building modern web applications, learning software engineering principles, and creating projects that improve both technical and problem-solving skills.
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
+
+* 🌱 Currently learning **Full-Stack Development**
+* ⚙️ Exploring modern **backend and frontend technologies**
+* 🚀 Interested in **Software Engineering**, **System Design**, and **Scalable Applications**
+* 🎨 Enthusiastic about **UI/UX Design**
+* 📚 Continuously improving through hands-on projects and self-learning
+
+---
+
+## 🌐 Connect With Me
+
 <div align="center">
 
-# 🌐 Socials
-
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.gg/xjCbanUzt)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.gg/xjCbanUzt)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)](https://facebook.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge\&logo=tiktok\&logoColor=white)](https://tiktok.com/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:your@email.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:your@email.com)
 
 </div>
 
 ---
 
-# 💻 Tech Stack
+## 💻 Technology Stack
 
 <div align="center">
 
-### 🌐 Frontend
+### Frontend Development
 
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![TailwindCSS](https://skillicons.dev/icons?i=tailwind)
-![TypeScript](https://skillicons.dev/icons?i=ts)
-![NextJS](https://skillicons.dev/icons?i=nextjs)
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,ts,nextjs&theme=dark"/>
 
-### ⚙️ Backend & Languages
+### Backend & Programming Languages
 
-![Java](https://skillicons.dev/icons?i=java)
-![Python](https://skillicons.dev/icons?i=python)
-![PHP](https://skillicons.dev/icons?i=php)
-![Lua](https://skillicons.dev/icons?i=lua)
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
-![ExpressJS](https://skillicons.dev/icons?i=express)
+<img src="https://skillicons.dev/icons?i=java,python,php,lua,nodejs,express&theme=dark"/>
 
-### 🗄️ Databases
+### Databases
 
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-![MariaDB](https://skillicons.dev/icons?i=mysql)
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark"/>
 
-### ☁️ Hosting & Tools
+### Tools & Platforms
 
-![Vercel](https://skillicons.dev/icons?i=vercel)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Figma](https://skillicons.dev/icons?i=figma)
+<img src="https://skillicons.dev/icons?i=git,github,vercel,figma&theme=dark"/>
 
 </div>
 
 ---
 
-<div align="center">
+## 📊 GitHub Analytics
 
-# 📊 GitHub Stats
+<div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=benedictlamoglia&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=benedictlamoglia&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=benedictlamoglia&layout=compact&theme=tokyonight&hide_border=true"/>
 
@@ -83,58 +77,46 @@ I enjoy learning modern technologies, building creative projects, solving progra
 
 ---
 
+## 📈 Contribution Activity
+
 <div align="center">
 
-# 🏆 GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=benedictlamoglia&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=benedictlamoglia&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
 ---
 
+## 🏆 Achievements
+
 <div align="center">
 
-# ✍️ Random Dev Quote
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<img src="https://github-profile-trophy.vercel.app/?username=benedictlamoglia&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8"/>
 
 </div>
 
 ---
 
-<div align="center">
+## 🎯 Current Focus
 
-# 📈 Contribution Graph
+* Building real-world full-stack projects
+* Improving backend architecture skills
+* Learning advanced Java & TypeScript
+* Exploring deployment and cloud technologies
+* Contributing to open-source communities
 
-[![Benedict's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=benedictlamoglia\&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+---
 
-</div>
+## ✨ Philosophy
+
+> “Consistency beats intensity. Small progress every day creates long-term growth.”
 
 ---
 
 <div align="center">
 
-# 🎯 Current Goals
-
-🔥 Build more full-stack projects
-🔥 Improve backend development skills
-🔥 Learn advanced Java and TypeScript
-🔥 Explore cloud deployment & DevOps
-🔥 Contribute to open-source projects
+<img src="https://komarev.com/ghpvc/?username=benedictlamoglia&style=for-the-badge&color=2563eb"/>
 
 </div>
 
----
-
-<div align="center">
-
-# ⚡ Fun Fact
-
-I enjoy turning ideas into projects and learning new technologies through hands-on experience.
-
-<img src="https://komarev.com/ghpvc/?username=benedictlamoglia&style=for-the-badge&color=blue"/>
-
-</div>
-
-<!-- Proudly customized by Benedict -->
+<!-- Professional GitHub Profile README -->
