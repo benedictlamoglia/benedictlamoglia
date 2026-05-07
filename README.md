@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=John%20Benedict&fontAlign=50&fontAlignY=40&color=0:0f172a,100:2563eb&fontColor=ffffff&desc=Aspiring%20Software%20Engineer%20%7C%20Web%20Developer&descAlignY=60&animation=fadeIn"/>
 
-# John Benedict
+# John Benedict Lamoglia
 
 ### Aspiring Software Engineer • Web Developer • Lifelong Learner
 
